@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=CalcBasica
+comment0.text=\r\n\ Classe\ da\ calculadora\ basica\ que\ executa\ as\ operacoes\ basicas.\r\n\ \r\n\ @author\ Jo\u00E3o\ Batistella\ da\ Costa,\ Guilherme\ Pereira\ de\ Rivoredo,\ Pedro\ Henrique\ Freire\ Pereira,\ Rafael\ Barrros\ Infantini\r\n\ @version\ 12/03/2026\r\n
+comment1.params=op1\ op2
+comment1.target=CalcBasica(double,\ double)
+comment2.params=
+comment2.target=void\ somar()
+comment3.params=
+comment3.target=void\ subtrair()
+comment4.params=
+comment4.target=void\ multiplicar()
+comment5.params=
+comment5.target=void\ dividir()
+comment6.params=
+comment6.target=double\ getResultado()
+numComments=7

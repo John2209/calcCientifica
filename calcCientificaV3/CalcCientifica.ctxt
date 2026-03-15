@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=CalcCientifica
+comment1.params=op1
+comment1.target=CalcCientifica(double)
+comment2.params=
+comment2.target=void\ seno()
+comment3.params=
+comment3.target=void\ fatorial()
+comment4.params=
+comment4.target=void\ inverso()
+comment5.params=
+comment5.target=double\ getResultado()
+numComments=6

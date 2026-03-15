@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=AppCalc
+comment0.text=\r\n\ Classe\ que\ contem\ a\ inicializa\u00E7ao\ das\ calculadoras.\r\n\ \r\n\ @author\ Jo\u00E3o\ Batistella\ da\ Costa,\ Guilherme\ Pereira\ de\ Rivoredo,\ Pedro\ Henrique\ Freire\ Pereira,\ Rafael\ Barrros\ Infantini\r\n\ @version\ 12/03/2026\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
